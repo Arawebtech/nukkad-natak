@@ -458,6 +458,26 @@ const logos = [
     img: "/clients/pvtClients/apollo-hospitals.png",
     alt: "Apollo Hospitals — nukkad natak client",
   },
+    {
+    img: "/clients/new/baxy-original.png",
+    alt: "Baxy Original — nukkad natak client",
+  },
+    {
+    img: "/clients/new/Mahindra-Lifespaces.webp",
+    alt: "Mahindra Lifespaces — nukkad natak client",
+  },
+    {
+    img: "/clients/new/POWERGRID.png",
+    alt: "POWERGRID — nukkad natak client",
+  },
+    {
+    img: "/clients/new/Tata_Power-DDL.jpg",
+    alt: "Tata_Power-DDL — nukkad natak client",
+  },
+     {
+    img: "/clients/new/Union_Bank_of_India.png",
+    alt: "Union_Bank_of_India — nukkad natak client",
+  },
 
 ];
 
